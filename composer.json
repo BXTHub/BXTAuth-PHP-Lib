@@ -1,0 +1,14 @@
+{
+  "name": "bxthub/bxtauth",
+  "version": "1.2.0",
+  "description": "BXTAuth PHP Library with Cloudflare DNS (1.1.1.1 / 1.0.0.1) and HWID support",
+  "type": "library",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": ["src/bxtauth.php"]
+  }
+}
